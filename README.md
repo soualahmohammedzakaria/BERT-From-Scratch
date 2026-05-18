@@ -1,4 +1,4 @@
-# BERT-From-Scratch
+# BERT From Scratch
 
 A minimal, educational BERT-style encoder implemented from scratch in pure Python with no external tensor library. It includes core pieces such as token/position/segment embeddings, multi-head self-attention, feed-forward blocks, and layer normalization. The implementation is designed to be simple and easy to understand, making it ideal for learning how BERT works under the hood. It also includes a comprehensive suite of unit tests using pytest to verify the correctness of each component.
 
